@@ -9,7 +9,7 @@
 | Field | Details |
 |---|---|
 | Project | ClassChat: TCP Client-Server Messaging Application |
-| Course | 315 |
+| Course | 413 |
 | Student(s) | Lena Sorphamixay |
 | Instructor | Yitoshee Rahman |
 | Submission date | November 28, 2026 |
